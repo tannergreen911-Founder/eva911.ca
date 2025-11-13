@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVA911 – Emergency Vehicle Assistant</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #222;
+    }
+
+    header {
+      background: #0c2e8a;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.3rem;
+      letter-spacing: 1px;
+    }
+
+    .tagline {
+      margin-top: 8px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 1.7rem;
+      margin-bottom: 10px;
+      color: #0c2e8a;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      margin: 20px 0;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      background: #ebeff5;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    a {
+      color: #0c2e8a;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>EVA911</h1>
+  <div class="tagline">Emergency Vehicle Assistant</div>
+</header>
+
+<div class="content">
+
+  <div class="card">
+    <h2 class="section-title">What is EVA911?</h2>
+    <p>
+      EVA911 is a public-safety platform designed to warn civilian drivers when
+      fire trucks and emergency vehicles are approaching. By combining real-time GPS,
+      intelligent routing, and vehicle-to-vehicle communication, EVA911 reduces
+      intersection collisions, improves driver awareness, and helps emergency
+      responders reach the scene faster.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Waze for Cities Partner</h2>
+    <p>
+      EVA911 is proud to be part of the <strong>Waze for Cities program</strong>, enabling
+      improved routing, map data accuracy, and future integration with in-app
+      emergency vehicle warnings.
+    </p>
+    <p>
+      We are currently applying for the <strong>Waze Transport SDK</strong> to bring
+      native Waze emergency alerts directly to civilian drivers.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">App Status</h2>
+    <p>
+      The EVA911 mobile app is currently in development. Pilot testing with local
+      fire services in Ontario will begin soon.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Contact</h2>
+    <p>
+      For partnership, collaboration, or pilot program inquiries, please contact:<br><br>
+      <strong>Tanner Green</strong><br>
+      Founder & Developer<br>
+      <a href="mailto:tannergreen737@gmail.com">tannergreen737@gmail.com</a>
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  © <span id="year"></span> EVA911 – Emergency Vehicle Assistant
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
